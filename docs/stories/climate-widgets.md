@@ -25,13 +25,13 @@ Finally, I wanted to allow students to interact with the data to build their int
 
 For my first attempt I thought I could turn this figure, that used to be in the course, into an actual "game":
 
-![](https://private-user-images.githubusercontent.com/4486578/616612640-a78bd8a1-a255-4030-ae33-ef7359bcf482.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY2MjYwNjgsIm5iZiI6MTc5NjYyNTc2OCwicGF0aCI6Ii80NDg2NTc4LzYxNjYxMjY0MC1hNzhiZDhhMS1hMjU1LTQwMzAtYWUzMy1lZjczNTliY2Y0ODIucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIwNyUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMDdUMDY0MjQ4WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9OTgyOTM2YzJjNjQ1YmMyMmQxYzRmMGRhYWEwYTZjMjBmMGFlNGM0YTVjY2Y3YzdlZTVjYzY3MjBjNDNkY2Y3OSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.nkzpx2WePI3rDt7V5xye2zrlXC6Un_ZDdKIAdxT6IFE)
+![Sterman (2008) task: sketch future CO2 emissions and net removal for a stabilisation scenario](./sterman_1.png)
 
 That was part of a really cool psychology study by [Sterman (2008)](https://www.science.org/doi/10.1126/science.1162574), where people interviewed had to draw CO<sub>2</sub> stocks and emissions.
 It made it clear that estimating flows from stocks is not intuitive to most.
 It came along with this other figure showing the most common answer:
 
-![](https://private-user-images.githubusercontent.com/4486578/616612639-90bbb9a8-3e76-48c0-97d1-68617f1835a2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY2MjYwNjgsIm5iZiI6MTc5NjYyNTc2OCwicGF0aCI6Ii80NDg2NTc4LzYxNjYxMjYzOS05MGJiYjlhOC0zZTc2LTQ4YzAtOTdkMS02ODYxN2YxODM1YTIucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIwNyUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMDdUMDY0MjQ4WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ZWZkYzE4YmQxYjBiYjFkYzVlY2IzNTJkMzM5YzZhNTc5ZWRiZmUwYzJhYWJkODA2N2FjMWQwOGZlODZjNTExNyZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.-w6xdSgSx7n_5gPAOKpcbQBlmAMfdmTsJd1yNXcU5pU)
+![Sterman (2008) typical subject response compared with the correct emissions trajectory](./sterman_2.png)
 
 
 As a [Julia](https://julialang.org/) user, I had fun experiences with the reactivity of [Pluto notebooks](https://plutojl.org/).
