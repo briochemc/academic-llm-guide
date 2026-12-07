@@ -1,14 +1,14 @@
-// Build-time loader: collects every story under docs/stories/ so the
-// Stories index and the category pages can list them as cards. Add a story
-// by dropping a markdown file in docs/stories/ with title, description,
+// Build-time loader: collects every story under docs/examples/ so the
+// Examples index and the category pages can list them as cards. Add a story
+// by dropping a markdown file in docs/examples/ with title, description,
 // author, date, tools and categories in its frontmatter; nothing else needs
 // editing. Category ids are the keys of categories.js.
 import { createContentLoader } from 'vitepress'
 
-export default createContentLoader('stories/*.md', {
+export default createContentLoader('examples/*.md', {
   transform(raw) {
     return raw
-      .filter(({ url }) => !url.endsWith('/stories/'))
+      .filter(({ url }) => !url.endsWith('/examples/'))
       .map(({ url, frontmatter }) => ({
         url,
         title: frontmatter.title,

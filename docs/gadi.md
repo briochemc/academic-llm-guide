@@ -36,8 +36,8 @@ Use case (conceptual):
 Based on internal communication, not a web source.
 :::
 
-## Stories
+## Examples
 
-Accounts from colleagues of using these tools on Gadi and other HPC systems. See [all stories](/stories/), or [contribute your own](/contribute).
+Accounts from colleagues of using these tools on Gadi and other HPC systems. See [all examples](/examples/), or [contribute your own](/contribute).
 
 <StoryCards category="hpc" />

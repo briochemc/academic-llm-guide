@@ -28,7 +28,7 @@ The site deploys on GitHub pages for free, so there's not much else to do...
 
 ## Except it's just a skeleton!
 
-Making this website into something useful requires users like me (and YOU!) to contribute stories, ideas, updates, corrections, etc.
+Making this website into something useful requires users like me (and YOU!) to contribute examples, ideas, updates, corrections, etc.
 This is the only way that it will become truly useful.
 So get in touch if you want to add anything here!
 

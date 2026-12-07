@@ -29,9 +29,9 @@ features:
     details: Data leakage, reliability, and suggested practices around prompts, audits, and tool choice.
     link: /risks
     linkText: Read
-  - title: Stories
+  - title: Examples
     details: Practical accounts from colleagues of using these tools on real research tasks, and what came out of it.
-    link: /stories/
+    link: /examples/
     linkText: Browse
 ---
 

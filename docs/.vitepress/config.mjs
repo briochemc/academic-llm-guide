@@ -16,7 +16,7 @@ export default withMermaid(defineConfig({
       { text: 'Reading & writing', link: '/papers' },
       { text: 'HPC (Gadi)', link: '/gadi' },
       { text: 'Safety', link: '/risks' },
-      { text: 'Stories', link: '/stories/' },
+      { text: 'Examples', link: '/examples/' },
     ],
 
     outline: { level: [2, 3], label: 'On this page' },

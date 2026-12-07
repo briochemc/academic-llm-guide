@@ -1,24 +1,28 @@
 # GenAI tools for coding
 
 ::: tip
-Most of these tools can read, write, and run code on your machine. Be deliberate about which directories and credentials they can reach.
+Most of these tools can read, write, and run code on your machine. Be careful about which directories and credentials they can reach.
 :::
 
-Prices are USD per month for one person, as shown on each vendor's pricing page on 8 September 2026. Annual billing is usually cheaper. UNSW-provided tools are listed first. <Badge type="warning" text="TBC" /> marks something we could not confirm on an official page.
+::: warning
+- Prices may be out of date.
+- <Badge type="warning" text="TBC" /> marks something we could not confirm on an official page.
+:::
 
-## Ways to use a coding assistant
+## There are different ways to use a coding assistant
 
-Every vendor below offers most of these. The second table says what each one is called.
+Every vendor below offers most of these modes:
 
 | Mode | What it is | Good for |
 |---|---|---|
-| **Chat** | Web, desktop, or mobile app. You paste code or upload files. | Questions, explanations, one-off snippets. |
-| **IDE** | An extension for VS Code, JetBrains, and others, or a dedicated editor. Inline completions plus an agent that edits files. | Day-to-day coding in your own environment. |
-| **CLI** | An agent in your terminal that reads, edits, and runs code in the current directory. | Multi-file changes, tests, refactors. Works over SSH, for example on Gadi. |
-| **Cloud agent** | Runs in the vendor's sandbox on a copy of your repository and returns a pull request. | Delegating a task. Nothing runs on your machine. |
-| **API** | Pay per token from scripts and pipelines. | Batch jobs and reproducible workflows. See [Gadi / HPC](/gadi). |
+| **Chat** | The original ChatGPT interface. Can be on the web, on desktop, or on mobile. | Simple stand-alone uestions, explanations, one-off snippets, with little context. |
+| **IDE** | An extension for [VS Code](https://code.visualstudio.com/), [JetBrains](https://www.jetbrains.com/), etc., or a dedicated editor like [Zed](https://zed.dev/). Inline completions plus an agent that edits files. | Day-to-day coding in your own environment and seeing diffs in the same window. Works over SSH (e.g., on Gadi). |
+| **CLI** | For everything: the agent that has CLI access can read, edit, and run code in the current directory. | Multi-file changes, tests, refactors, etc. Works over SSH (e.g., on Gadi). |
+| **Cloud agent** | Runs in the vendor's sandbox on a copy of your repository and returns a pull request. | Delegating a task. Nothing runs on your machine. For developers in charge of large libraries |
 
-## At a glance
+There probably are tons of other ways to use these, so feel free to add one if you find it useful.
+
+## Vendors
 
 | Tool | Access at UNSW | Individual price (USD/month) | API ($ per million tokens, in / out) |
 |---|---|---|---|
@@ -58,8 +62,8 @@ Every vendor below offers most of these. The second table says what each one is 
 - Google: https://gemini.google/subscriptions/ · https://antigravity.google/pricing · https://jules.google/docs/usage-limits · https://ai.google.dev/gemini-api/docs/pricing · https://geminicli.com/docs/resources/quota-and-pricing/
 - Mistral: https://mistral.ai/pricing · https://mistral.ai/pricing/api/ · https://mistral.ai/products/vibe
 
-## Stories
+## Examples
 
-Accounts from colleagues of using coding assistants on real research tasks. See [all stories](/stories/), or [contribute your own](/contribute).
+Accounts from colleagues of using coding assistants on real research tasks. See [all examples](/examples/), or [contribute your own](/contribute).
 
 <StoryCards category="coding" />

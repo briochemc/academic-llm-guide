@@ -1,11 +1,11 @@
 <script setup>
 import { computed } from 'vue'
 import { withBase } from 'vitepress'
-import { data as stories } from '../stories.data.js'
+import { data as examples } from '../examples.data.js'
 import CategoryTags from './CategoryTags.vue'
 
-// Lists stories as cards. With no props it lists every story (Stories index);
-// with `category="coding"` it lists only stories tagged with that category
+// Lists examples as cards. With no props it lists every story (Examples index);
+// with `category="coding"` it lists only examples tagged with that category
 // id in their frontmatter (category pages).
 const props = defineProps({
   category: { type: String, default: '' },
@@ -13,8 +13,8 @@ const props = defineProps({
 
 const shown = computed(() =>
   props.category
-    ? stories.filter((s) => s.categories.includes(props.category))
-    : stories,
+    ? examples.filter((s) => s.categories.includes(props.category))
+    : examples,
 )
 </script>
 
@@ -36,7 +36,7 @@ const shown = computed(() =>
       <CategoryTags :categories="s.categories" class="story-categories" />
     </article>
   </div>
-  <p v-else class="story-empty">No stories in this category yet.</p>
+  <p v-else class="story-empty">No examples in this category yet.</p>
 </template>
 
 <style scoped>
