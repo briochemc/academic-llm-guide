@@ -1,6 +1,6 @@
 ---
-title: Building the skeleton of this website
-description: TODO one or two sentences. What I wanted (a small guide site), what I asked the LLM for, and what I got.
+title: Building this website
+description: How this small website was made from scratch.
 author: Benoît Pasquier
 date: 2026-12
 tools: [Claude Code, VitePress, GitHub Pages]
@@ -13,30 +13,27 @@ categories: [coding]
 
 <CategoryTags :categories="$frontmatter.categories" />
 
-## Why a website, and why not build it by hand
+## A website instead of plain docs
 
-TODO: who the guide is for, and why I had neither the web skills nor the time to set one up myself.
+We started a monthly group discussion about using genAI tools at the CCRC.
+And, at first, I thought I should write notes and collect them cleanly into some markdown or PDF files, to share with everyone.
+But then I thought I could use an LLM to build a website that would be much easier to navigate, and more fun to consult.
 
-## Step 1: Describe what I wanted
+## Building the website
 
-TODO: what I gave the LLM to start from (audience, the pages I had in mind, the tone), and what I left for it to decide (VitePress, layout, deployment).
+Perhaps the easiest task I have given an LLM. I told it to use a framework (Vitepress), which I knew from using it for the documentation of one of my Julia packages ([AIBECS](https://juliaocean.github.io/AIBECS.jl/stable/)).
+I described the structure and the purpose.
+And that was pretty much it.
+The site deploys on GitHub pages for free, so there's not much else to do...
 
-## Step 2: Get a skeleton, then iterate
+## Except it's just a skeleton!
 
-TODO: what came out of the first pass (pages, navigation, GitHub Pages deploy), and the small rounds of changes after it (dropping the sidebar, the contribute page, the Stories section and its category tags).
+Making this website into something useful requires users like me (and YOU!) to contribute stories, ideas, updates, corrections, etc.
+This is the only way that it will become truly useful.
+So get in touch if you want to add anything here!
 
-## What the LLM did, and what I did
+See also the [How to contribute](/contribute) page.
 
-TODO: the split. The LLM wrote the scaffolding and the plumbing; the content and the opinions are mine. Say which parts I rewrote or threw away.
 
-## What did not work first time
-
-TODO: one or two concrete snags (for example, Mermaid diagrams in the dev server) and how they were sorted out.
-
-## Why does this use of LLMs work?
-
-- **TODO: low stakes, easy to check.** I can see in the browser whether a page is right.
-- **TODO: a skeleton, not the content.**
-- **TODO: a third point.**
 
 You can find all the files in the [academic-llm-guide repository on GitHub](https://github.com/briochemc/academic-llm-guide), and [build the site locally](/build-locally).
