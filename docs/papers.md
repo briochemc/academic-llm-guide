@@ -47,3 +47,9 @@ Prices are USD per month for one person, as shown on each vendor's pricing page 
 - Gemini Notebook: https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/ · https://support.google.com/notebooklm/answer/16213268 · https://workspace.google.com/products/notebooklm/
 - Jenni AI: https://jenni.ai/pricing
 - Deep research: https://openai.com/chatgpt/pricing/ · https://support.claude.com/en/articles/11088861-using-research-on-claude-ai · https://support.google.com/gemini/answer/15719111
+
+## Stories
+
+Accounts from colleagues of using these tools for reading and writing papers. You can also [contribute your own](/contribute).
+
+<StoryCards category="papers" />
