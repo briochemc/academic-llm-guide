@@ -9,6 +9,7 @@ Key points from source:
 - VSCode runs locally, while code executes on Gadi
 - Connection is made using SSH
 - Remote-SSH extension is used for this workflow
+- For VS Code extensions (including UNSW ChatGPT Edu), see [ChatGPT in VS Code](/coding#chatgpt-in-vs-code)
 
 ## Running GenAI workflows on HPC
 

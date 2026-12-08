@@ -20,12 +20,12 @@ The maintained list is on the staff-only [AI@UNSW SharePoint](https://unsw.share
 
 ## ChatGPT Edu
 
-Details are in UNSW's [announcement](https://www.unsw.edu.au/newsroom/news/2025/09/unsw-sydney-inks-australias-biggest-chatgpt-edu-deal-with-openai) and on [AI@UNSW on MyIT](https://www.unsw.edu.au/myit/emerging-technologies/ai). The points that matter for researchers:
+Details are in UNSW's [announcement](https://www.unsw.edu.au/newsroom/news/2025/09/unsw-sydney-inks-australias-biggest-chatgpt-edu-deal-with-openai), on [AI@UNSW on MyIT](https://www.unsw.edu.au/myit/emerging-technologies/ai) and recently instructions on [Using ChatGPT Edu](https://www.unsw.edu.au/myit/services/software-applications/using-chat-gpt). The points that matter for researchers:
 
 - Sign in with your zID, not a personal account. OpenAI does not train on what you submit.
 - The agreement does not override privacy, confidentiality, IP, or ethics rules.
 - HDR candidates should talk to their supervisor before using it for their research.
-- Codex is part of Edu plans but has to be switched on by UNSW <Badge type="warning" text="TBC" />.
+- Codex is part of Edu plans; see [ChatGPT in VS Code](/coding#chatgpt-in-vs-code) for IDE setup.
 
 ## What UNSW expects in research
 
