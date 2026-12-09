@@ -22,7 +22,7 @@ Every vendor below offers most of these. The second table says what each one is 
 
 | Tool | Access at UNSW | Individual price (USD/month) | API ($ per million tokens, in / out) |
 |---|---|---|---|
-| **ChatGPT & Codex** (OpenAI) | **UNSW-provided** through ChatGPT Edu for staff. See [GenAI at UNSW](/guidance#chatgpt-edu) and [ChatGPT in VS Code](#chatgpt-in-vs-code). | Free $0 · Go $8 · Plus $20 · Pro $100 or $200. Codex is on every plan. | GPT-6 Astra $10 / $50 · GPT-5 nano $0.05 / $0.40 |
+| **ChatGPT & Codex** (OpenAI) | **UNSW-provided** through ChatGPT Edu for staff. See [GenAI at UNSW](/guidance#chatgpt-edu) and [ChatGPT in VS Code](/guidance#chatgpt-in-vs-code). | Free $0 · Go $8 · Plus $20 · Pro $100 or $200. Codex is on every plan. | GPT-6 Astra $10 / $50 · GPT-5 nano $0.05 / $0.40 |
 | **Microsoft Copilot Chat** (Microsoft) | **UNSW-provided** for all staff and students, with enterprise data protection. Not a coding agent, but fine for questions about code. See [GenAI at UNSW](/guidance#tools-unsw-provides). | Included. | Not sold separately |
 | **GitHub Copilot** (GitHub) | Personal account. Verified teachers get Copilot Pro free and verified students get the Student plan free, via GitHub Education. | Free $0 · Pro $10 · Pro+ $39 · Max $100 · Business $19/seat. Usage above the plan allowance is billed in credits at $0.01 each. | Not sold. Uses OpenAI, Anthropic, and Google models. |
 | **Claude** (Anthropic) | Personal account. PIs in natural sciences, maths, CS, or engineering can apply for a free 12-month Team plan (Standard seats $0, Premium seats $15). | Free $0 · Pro $20 ($17 annual) · Max $100 or $200 · Team $25/seat. Claude Code and Cowork need a paid plan or API billing. | Opus 5 $5 / $25 · Sonnet 5 $2 / $10 · Haiku 4.5 $1 / $5 · Fable 5.1 $10 / $50 |
@@ -34,7 +34,7 @@ Every vendor below offers most of these. The second table says what each one is 
 
 | Tool | Chat | IDE | VS Code extension | CLI | Cloud agent | Other |
 |---|---|---|---|---|---|---|
-| **ChatGPT & Codex** | ChatGPT (web, desktop, mobile) | Codex extension for VS Code, Cursor, JetBrains, Xcode | Yes (`openai.chatgpt`, [setup below](#chatgpt-in-vs-code)) | Codex CLI (open source) | Codex cloud (from the web, GitHub, Slack) | Codex in the ChatGPT desktop app. Codex Remote drives your computer from the mobile app. |
+| **ChatGPT & Codex** | ChatGPT (web, desktop, mobile) | Codex extension for VS Code, Cursor, JetBrains, Xcode | Yes (`openai.chatgpt`, [setup instructions](/guidance#chatgpt-in-vs-code)) | Codex CLI (open source) | Codex cloud (from the web, GitHub, Slack) | Codex in the ChatGPT desktop app. Codex Remote drives your computer from the mobile app. |
 | **Microsoft Copilot Chat** | Copilot (web, Teams, Edge, mobile) | — | No | — | — | — |
 | **GitHub Copilot** | GitHub Copilot app (desktop) | VS Code, Visual Studio, JetBrains, Xcode, Eclipse | Yes (`GitHub.copilot`) | Copilot CLI | Copilot cloud agent on github.com | Copilot code review. GitHub Mobile. |
 | **Claude** | Claude (web, desktop, mobile) | Claude Code in VS Code and JetBrains | Yes (`anthropic.claude-code`) | Claude Code | Claude Code on the web | Claude Cowork, a desktop agent for files and documents rather than code. Claude in Chrome. Claude Code in Slack and GitHub Actions. |
@@ -47,19 +47,6 @@ Every vendor below offers most of these. The second table says what each one is 
 - Google replaced Gemini CLI with Antigravity CLI for consumer plans in June 2026 and ended the free Gemini Code Assist tier for individuals.
 - Codex is now included in every ChatGPT plan, including Free and Edu.
 - GitHub Copilot moved from "premium requests" to credit-based billing and added a Max plan and a free Student plan.
-:::
-
-## ChatGPT in VS Code
-
-You can use OpenAI's Codex extension in VS Code with a UNSW **ChatGPT Edu** licence (see [GenAI at UNSW](/guidance#chatgpt-edu)) or a personal ChatGPT plan.
-
-1. Open the Extensions view in VS Code (`Cmd+Shift+X` on macOS, `Ctrl+Shift+X` on Windows/Linux), search for **Codex** (`openai.chatgpt`), and install it.
-2. Open the extension sidebar and click **Sign in with ChatGPT**.
-3. In the browser window that opens, sign in with your UNSW account (`zID@ad.unsw.edu.au` via SSO) and select the **UNSW** Edu workspace (or sign in with a personal account if you are not using Edu).
-4. Check in the extension that you are in the right workspace, and review the command approval setting before letting it run terminal commands.
-
-::: tip If it signs you into a personal account
-If your default browser is already logged into a personal ChatGPT account, sign out there (or use a separate browser profile) and sign in again from VS Code so it attaches to your UNSW Edu workspace.
 :::
 
 ## Sources
